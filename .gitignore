@@ -1,0 +1,15 @@
+# Environment Variables
+.env
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+
+# Python Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
